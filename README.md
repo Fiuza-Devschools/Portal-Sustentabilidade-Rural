@@ -1,9 +1,8 @@
-🌱 Portal de Sustentabilidade Rural
+# 🌱 Portal de Sustentabilidade Rural
 
-Um portal educativo desenvolvido com HTML5, CSS3 e JavaScript puro, inspirado no tema "Sustentabilidade Rural: Conectando o Campo e a Cidade".
+Um portal educativo desenvolvido com **HTML5**, **CSS3** e **JavaScript puro**, inspirado no tema **"Sustentabilidade Rural: Conectando o Campo e a Cidade"**.
 
 O objetivo deste projeto é apresentar, de forma organizada e visualmente agradável, como práticas sustentáveis no meio rural contribuem para a preservação ambiental, a produção de alimentos e a qualidade de vida nas cidades, reforçando a relação de interdependência entre campo e cidade.
-
 
 ---
 
@@ -50,18 +49,6 @@ Cada página aborda o tema de forma organizada, apresentando:
 
 ---
 
-## 🎨 Características
-
-* Layout responsivo
-* HTML semântico
-* Código organizado
-* CSS componentizado
-* Design limpo e moderno
-* Navegação simples
-* Animações discretas para melhorar a experiência do usuário
-
-
----
 
 ## 🚀 Status
 
